@@ -32,4 +32,4 @@ Code written with AI assistance (Claude) and reviewed and run by the author.
 
 ## License
 
-To be chosen by the author (AGPL-3.0 suggested for network services).
+GNU AGPL-3.0, see `LICENSE`.
